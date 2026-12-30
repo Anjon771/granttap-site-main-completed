@@ -1,64 +1,20 @@
-# GrantTap Personal website
+# One Tap
 
-GrantTap is a Personal live control center for local coding agents:
+an app website where a coding helper asks a question and a watch answers with one tap It works on phones and computers.
 
-> See what your coding agents are doing. Step in when they need you.
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-The public site presents one product for iPhone and Apple Watch across Claude
-Code, Codex, Cursor Beta, and Grok Build where its implemented behavior is
-available. The site presents one Personal product.
+## Run it
 
-Project Mesh coordinates those existing agents with bounded encrypted task
-state, dependencies, resource claims, agent-to-agent questions, and same-task
-handoffs across computers. Project Governance decides, per Project, which
-skills, MCP servers, and shell access agents may use, and every linked computer
-applies the same policy. It does not copy hidden reasoning or turn GrantTap
-into a coding agent or an unrestricted orchestrator.
+Open `index.html` in a browser. There is nothing to install.
 
-## Install
+## Change it
 
-```bash
-npm install -g granttap-mcp
-granttap setup
-```
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-- [granttap-mcp source](https://github.com/sergii-ziborov/granttap-mcp)
-- [npm package](https://www.npmjs.com/package/granttap-mcp)
-- [ciphertext relay source](https://github.com/sergii-ziborov/granttap-relay)
+This is a demo. Orders are not sent anywhere.
 
-## Public customer pages
+## Source
 
-- [Pricing](https://granttap.com/pricing)
-- [Privacy](https://granttap.com/privacy)
-- [Terms](https://granttap.com/terms)
-- [Support](https://granttap.com/support)
-- [Security](https://granttap.com/security)
-- [Data choices](https://granttap.com/data-rights)
-- [Accessibility](https://granttap.com/accessibility)
-- [Licenses](https://granttap.com/licenses)
-
-## Development
-
-Node.js 22.13 or newer is required.
-
-```bash
-npm install
-npm run typecheck
-npm test
-npm run lint
-```
-
-The site uses React, vinext, and Cloudflare tooling. `.openai/hosting.json`
-binds the Sites project, while `wrangler.production.jsonc` describes the
-canonical Cloudflare deployment. Do not publish without explicit authorization.
-
-Product captures under `public/product/` must come from deterministic sample
-data and contain no real pairing, task, repository, credential, or audit data.
-
-## Current captures
-
-<p align="center">
-  <img src="public/product/iphone-command-center.png" width="230" alt="GrantTap Now">
-  <img src="public/product/iphone-chat.png" width="230" alt="GrantTap task timeline">
-  <img src="public/product/iphone-mcp-usage.png" width="230" alt="GrantTap Usage">
-</p>
+Based on GrantTap The page, styles and scripts were rewritten; the images come from the original.

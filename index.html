@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Tap | Yes, no, back to lunch</title>
+<meta name="description" content="An app page where a coding helper asks a question and a watch answers it with one tap as you scroll.">
+<link rel="icon" href="img/w2.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">One Tap</a>
+  <nav aria-label="Main"><a href="#make">Watch</a><a href="#menu">Get it</a><a href="#about">Why</a><a href="#find">Help</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>Yes. No.</i></span> <span><i>Back to lunch.</i></span></h1>
+  <div class="ph"><img src="img/home.webp" alt="The app on a phone, with a list of questions waiting for an answer" width="690" height="1500"></div><div class="wt"><img src="img/w2.webp" alt="The app on a watch, with the buttons Deny and Allow" width="416" height="496"></div>
+  <div class="say"><p>Your coding helpers work on the computer. When they need you, your phone or watch gives a little knock.</p><a class="btn" href="#menu">See what you get</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="fa"><rect x="168" y="150" width="264" height="310" rx="52"/></clipPath></defs><g id="arm"><path d="M208 100Q212 20 226-10H374Q388 20 392 100ZM208 510Q212 590 226 620H374Q388 590 392 510Z" fill="#ffb59b"/></g><rect x="442" y="236" width="20" height="58" rx="9" fill="#5b4a45"/><rect x="142" y="122" width="316" height="366" rx="82" fill="#1c1210"/><rect x="150" y="130" width="300" height="350" rx="76" fill="#000"/><g clip-path="url(#fa)"><image class="fc" href="img/w1.webp" x="168" y="148" width="264" height="315"/><image class="fc" href="img/w2.webp" x="168" y="148" width="264" height="315"/><image class="fc" href="img/w3.webp" x="168" y="148" width="264" height="315"/></g>
+<g id="wv" fill="none" stroke="#1c1210" stroke-width="9" stroke-linecap="round"><path d="M112 230Q82 305 112 380M76 200Q34 305 76 410"/><path d="M488 230Q518 305 488 380M524 200Q566 305 524 410"/></g><circle id="rip" cx="366" cy="396" fill="none" stroke="#7dffb0" stroke-width="10"/><g id="fin"><path d="M-26 6Q-30-34 0-36Q30-34 28 6L42 220H-40Z" fill="#f0a37f"/><path d="M-15-8Q-14-26 0-27Q14-26 14-8Q14 2 0 2Q-15 2-15-8Z" fill="#ffd9c7"/></g><g id="ok"><circle cx="300" cy="306" r="92" fill="#1fc46b"/><path d="M256 308L288 340L346 276" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div>
+  <div><h2>Knock knock</h2><ol id="steps">
+    <li><h3>Somebody is working</h3><p>Not you. You are holding a sandwich.</p></li>
+    <li><h3>May I run this?</h3><p>It tells you what it wants, and how risky it is.</p></li>
+    <li><h3>Yes</h3><p>One tap. No laptop, no chair, no password dance.</p></li>
+    <li><h3>Done</h3><p>The tests passed. The sandwich is still warm.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Take only what you need</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Why ask at all?</h2><p class="rise">Because a helper that can do anything will, one day, do anything. Small jobs go through by themselves. Big ones wait for you.</p><p class="rise">You choose what is small. You can change your mind at three in the morning.</p></div>
+  <div class="pic2 rise"><img src="img/safe.webp" alt="The security page of the app, with a row of green switches" width="690" height="1500" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/w1.webp" alt="The app on a watch, showing one question waiting" width="416" height="496" loading="lazy"></div>
+  <div><h2 class="rise">It will not knock?</h2><p class="rise">Look at the little moon on your watch. If the moon is on, nobody can reach you, and that includes us. Quite right too.</p><p class="rise"><a class="btn" href="#menu">Choose your setup</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(21vw,336px)"><span style="--i:0">A</span><span style="--i:1">l</span><span style="--i:2">l</span><span style="--i:3">o</span><span style="--i:4">w</span><span style="--i:5">e</span><span style="--i:6">d</span></p><div class="wrap foot"><p>You may now put your arm down.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your setup</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Save my setup</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
